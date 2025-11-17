@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RK Watchverse - Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1><a href="index.html" class="logo">RK Watchverse</a></h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="product.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+          <li><a href="login-signup.html">Login / Signup</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Contact Us</h2>
+    <form id="contactForm" action="https://formsubmit.co/raahimkhurram436@gmail.com" method="POST">
+      <label for="name">Name:</label><br />
+      <input type="text" id="name" name="name" required /><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" required /><br />
+
+      <label for="message">Message:</label><br />
+      <textarea id="message" name="message" rows="5" required></textarea><br />
+
+      <!-- Honeypot to prevent spam -->
+      <input type="text" name="_honey" style="display:none" />
+      <!-- Disable captcha -->
+      <input type="hidden" name="_captcha" value="false" />
+      <!-- Redirect after submit -->
+      <input type="hidden" name="_next" value="thankyou.html" />
+
+      <button type="submit">Send</button>
+    </form>
+    <p id="formResponse"></p>
+  </main>
+
+  <script>
+    const form = document.getElementById("contactForm");
+    const response = document.getElementById("formResponse");
+
+    form.addEventListener("submit", (e) => {
+      // optional: show a thank you message or loading indicator
+      response.textContent = "Sending your message...";
+    });
+  </script>
+  <div class="service">
+  <h3>Payment Options</h3>
+  <p>We accept <strong>only online payments</strong> through secure and trusted gateways for your convenience and safety.</p>
+</div>
+<h2>Rate Our Service</h2>
+
+<div class="rating-box">
+    <div class="stars">
+        ★★★★★
+    </div>
+
+    <input type="hidden" id="ratingValue" value="0">
+
+    <label for="fb">Your Feedback:</label>
+    <textarea id="fb" rows="4" placeholder="Write your review..."></textarea>
+
+    <button id="submitRating">Submit Rating</button>
+
+    <p id="ratingResponse"></p>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

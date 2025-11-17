@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RK Watchverse - Login / Signup</title>
+  <style>
+    /* Reset & basic */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      width: 350px;
+      animation: fadeIn 0.6s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0; 
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1; 
+        transform: translateY(0);
+      }
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #555;
+    }
+
+    input[type="text"], input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1.8px solid #ccc;
+      font-size: 15px;
+      transition: border-color 0.3s ease;
+    }
+    input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus {
+      border-color: #60a5fa;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      background: #60a5fa;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #3b82f6;
+      transform: scale(1.05);
+    }
+
+    .toggle-text {
+      text-align: center;
+      margin-top: 18px;
+      font-size: 14px;
+      color: #666;
+    }
+    .toggle-text button {
+      background: none;
+      border: none;
+      color: #60a5fa;
+      cursor: pointer;
+      font-weight: 600;
+      padding: 0;
+    }
+    .toggle-text button:hover {
+      text-decoration: underline;
+    }
+
+    /* Hide signup by default */
+    .signup-form {
+      display: none;
+    }
+    .show {
+      display: block !important;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- LOGIN FORM -->
+    <form id="login-form" class="login-form show" autocomplete="off">
+      <h2>Login</h2>
+      <div class="form-group">
+        <label for="login-email">Email</label>
+        <input type="email" id="login-email" placeholder="Enter your email" required />
+      </div>
+      <div class="form-group">
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Enter your password" required />
+      </div>
+      <button type="submit">Login</button>
+      <div class="toggle-text">
+        Don't have an account? <button type="button" id="show-signup">Sign Up</button>
+      </div>
+    </form>
+
+    <!-- SIGNUP FORM -->
+    <form id="signup-form" class="signup-form" autocomplete="off">
+      <h2>Sign Up</h2>
+      <div class="form-group">
+        <label for="signup-name">Full Name</label>
+        <input type="text" id="signup-name" placeholder="Enter your full name" required />
+      </div>
+      <div class="form-group">
+        <label for="signup-email">Email</label>
+        <input type="email" id="signup-email" placeholder="Enter your email" required />
+      </div>
+      <div class="form-group">
+        <label for="signup-password">Password</label>
+        <input type="password" id="signup-password" placeholder="Create a password" required />
+      </div>
+      <button type="submit">Sign Up</button>
+      <div class="toggle-text">
+        Already have an account? <button type="button" id="show-login">Login</button>
+      </div>
+    </form>
+
+  </div>
+
+  <script>
+    const loginForm = document.getElementById('login-form');
+    const signupForm = document.getElementById('signup-form');
+    const showSignupBtn = document.getElementById('show-signup');
+    const showLoginBtn = document.getElementById('show-login');
+
+    showSignupBtn.addEventListener('click', () => {
+      loginForm.classList.remove('show');
+      signupForm.classList.add('show');
+    });
+
+    showLoginBtn.addEventListener('click', () => {
+      signupForm.classList.remove('show');
+      loginForm.classList.add('show');
+    });
+
+    // Optional: prevent default submit (no backend)
+    loginForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Login form submitted (no backend implemented)');
+    });
+
+    signupForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Signup form submitted (no backend implemented)');
+    });
+  </script>
+  
+</body>
+</html>

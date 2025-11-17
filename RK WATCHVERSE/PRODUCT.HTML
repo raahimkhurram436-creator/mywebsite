@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RK Watchverse - Product Details</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        /* Quick styles for wishlist button */
+        .wishlist-btn {
+            background-color: #ff6b6b;
+            border: none;
+            color: white;
+            padding: 8px 15px;
+            margin-left: 10px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+        .wishlist-btn.added {
+            background-color: #4ade80; /* green */
+        }
+        .product {
+            position: relative;
+            padding-bottom: 40px;
+        }
+        .product-buttons {
+            margin-top: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="index.html" class="logo">RK Watchverse</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="product.html" class="active">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container product-detail">
+        <!-- Single Product Detail -->
+        <h2>Classic Watch</h2>
+        <img src="OIP (3).webp" alt="Classic Watch" />
+        <p>Elegant & timeless watch with leather straps and water resistance.</p>
+        <p>Price: PKR2500</p>
+        <div class="product-buttons">
+            <button class="add-to-cart" data-name="Classic Watch" data-price="2500">Add to Cart</button>
+            <button class="buy-now" data-name="Classic Watch" data-price="2500">Buy Now</button>
+            <button class="wishlist-btn" data-name="Classic Watch">Add to Wishlist</button>
+        </div>
+
+        <h3>Specifications</h3>
+        <ul>
+            <li>Water Resistant: Yes</li>
+            <li>Battery Life: 2 Years</li>
+            <li>Material: Leather & Stainless Steel</li>
+        </ul>
+
+        <h3>User Reviews</h3>
+        <p>"Very stylish and comfortable." - User1</p>
+        <p>"Worth the price!" - User2</p>
+    </main>
+
+    <section class="container">
+        <h2 style="margin-top: 50px; text-align: center; color: #60a5fa;">More Products</h2>
+        <div class="products">
+
+            <div class="product">
+                <img src="OIP (4).webp" alt="Watch 1" />
+                <h3>Classic Silver</h3>
+                <p>Elegant silver dial watch with leather strap.</p>
+                <p class="price">PKR3,499</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Classic Silver" data-price="3499">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Classic Silver" data-price="3499">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Classic Silver">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (5).webp" alt="Watch 2" />
+                <h3>RK Sports Black</h3>
+                <p>Durable sports watch with black rubber strap.</p>
+                <p class="price">PKR4,299</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Sports Black" data-price="4299">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Sports Black" data-price="4299">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Sports Black">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (6).webp" alt="Watch 3" />
+                <h3>RK Minimal White</h3>
+                <p>Sleek minimalistic white dial wristwatch.</p>
+                <p class="price">PKR3,999</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Minimal White" data-price="3999">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Minimal White" data-price="3999">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Minimal White">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (7).webp" alt="Watch 4" />
+                <h3>RK Chrono Blue</h3>
+                <p>Chronograph watch with blue dial and stainless steel strap.</p>
+                <p class="price">PKR5,299</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Chrono Blue" data-price="5299">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Chrono Blue" data-price="5299">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Chrono Blue">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="download.webp" alt="Watch 5" />
+                <h3>RK Gold Edition</h3>
+                <p>Luxurious gold-plated watch for special occasions.</p>
+                <p class="price">PKR7,499</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Gold Edition" data-price="7499">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Gold Edition" data-price="7499">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Gold Edition">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (8).webp" alt="Watch 6" />
+                <h3>RK Classic Brown</h3>
+                <p>Classic brown leather strap watch with analog display.</p>
+                <p class="price">PKR3,799</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Classic Brown" data-price="3799">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Classic Brown" data-price="3799">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Classic Brown">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (9).webp" alt="Watch 7" />
+                <h3>RK Digital Pro</h3>
+                <p>Modern digital watch with multi-functional display.</p>
+                <p class="price">PKR2,899</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Digital Pro" data-price="2899">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Digital Pro" data-price="2899">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Digital Pro">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (17).webp" alt="Watch 8" />
+                <h3>RK Sports Red</h3>
+                <p>Vibrant red sports watch with shock resistance.</p>
+                <p class="price">PKR4,199</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Sports Red" data-price="4199">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Sports Red" data-price="4199">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Sports Red">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="71MW2c6W4PL._AC_SL1500_.jpg" alt="Watch 9" />
+                <h3>RK Elegant Rose</h3>
+                <p>Rose gold finish watch with delicate design.</p>
+                <p class="price">PKR6,299</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Elegant Rose" data-price="6299">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Elegant Rose" data-price="6299">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Elegant Rose">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="download (1).webp" alt="Watch 10" />
+                <h3>RK Black Leather</h3>
+                <p>Black dial with genuine leather strap.</p>
+                <p class="price">PKR4,599</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Black Leather" data-price="4599">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Black Leather" data-price="4599">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Black Leather">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="th.webp" alt="Watch 11" />
+                <h3>RK Silver Sport</h3>
+                <p>Sporty silver watch with water resistance.</p>
+                <p class="price">PKR4,099</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Silver Sport" data-price="4099">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Silver Sport" data-price="4099">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Silver Sport">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (16).webp" alt="Watch 12" />
+                <h3>RK Navy Blue</h3>
+                <p>Navy blue dial with stainless steel strap.</p>
+                <p class="price">PKR4,799</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Navy Blue" data-price="4799">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Navy Blue" data-price="4799">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Navy Blue">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (15).webp" alt="Watch 13" />
+                <h3>RK Urban Grey</h3>
+                <p>Grey dial watch perfect for urban style.</p>
+                <p class="price">PKR3,899</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Urban Grey" data-price="3899">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Urban Grey" data-price="3899">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Urban Grey">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (14).webp" alt="Watch 14" />
+                <h3>RK Classic White</h3>
+                <p>Simple white dial watch with brown strap.</p>
+                <p class="price">PKR3,499</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Classic White" data-price="3499">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Classic White" data-price="3499">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Classic White">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="51hbbkGaSKL._UL1188_.jpg" alt="Watch 15" />
+                <h3>RK Retro Black</h3>
+                <p>Retro styled watch with black dial.</p>
+                <p class="price">PKR3,699</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Retro Black" data-price="3699">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Retro Black" data-price="3699">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Retro Black">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="product-jpeg-1000x1000.webp" alt="Watch 16" />
+                <h3>RK Blue Sport</h3>
+                <p>Sporty watch with blue accents and rubber strap.</p>
+                <p class="price">PKR4,499</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Blue Sport" data-price="4499">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Blue Sport" data-price="4499">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Blue Sport">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (13).webp" alt="Watch 17" />
+                <h3>RK Elegant Black</h3>
+                <p>Black dial with silver frame for elegant look.</p>
+                <p class="price">PKR5,299</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Elegant Black" data-price="5299">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Elegant Black" data-price="5299">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Elegant Black">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (12).webp" alt="Watch 18" />
+                <h3>RK Classic Rose</h3>
+                <p>Rose dial watch with stainless steel strap.</p>
+                <p class="price">PKR4,899</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Classic Rose" data-price="4899">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Classic Rose" data-price="4899">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Classic Rose">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (11).webp" alt="Watch 19" />
+                <h3>RK Sporty Green</h3>
+                <p>Green dial watch designed for active lifestyle.</p>
+                <p class="price">PKR4,299</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Sporty Green" data-price="4299">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Sporty Green" data-price="4299">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Sporty Green">Add to Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="OIP (10).webp" alt="Watch 20" />
+                <h3>RK Elegant White</h3>
+                <p>White dial with clean and classy design.</p>
+                <p class="price">PKR5,199</p>
+                <div class="product-buttons">
+                    <button class="add-to-cart" data-name="RK Elegant White" data-price="5199">Add to Cart</button>
+                    <button class="buy-now" data-name="RK Elegant White" data-price="5199">Buy Now</button>
+                    <button class="wishlist-btn" data-name="RK Elegant White">Add to Wishlist</button>
+                </div>
+            </div>
+
+        </div>
+
+        <script>
+            // BUY NOW FUNCTION FOR ALL PRODUCTS
+            document.querySelectorAll(".buy-now").forEach(btn => {
+                btn.addEventListener("click", function () {
+                    let name = this.getAttribute("data-name");
+                    let price = this.getAttribute("data-price");
+                    let productBox = this.closest(".product, .product-detail");
+                    let img = productBox.querySelector("img").src;
+
+                    localStorage.setItem("productName", name);
+                    localStorage.setItem("productPrice", price);
+                    localStorage.setItem("productImg", img);
+                    localStorage.setItem("productQty", 1);
+
+                    window.location.href = "order-summary.html";
+                });
+            });
+
+            // WISHLIST FUNCTIONALITY
+            const wishlistKey = 'wishlistItems';
+
+            // Get wishlist from localStorage or init

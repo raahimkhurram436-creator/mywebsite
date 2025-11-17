@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RK Watchverse - Wishlist</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #60a5fa;
+            margin-bottom: 30px;
+        }
+        .wishlist-item {
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+        }
+        .wishlist-item img {
+            width: 100px;
+            height: auto;
+            margin-right: 20px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        .wishlist-item-details {
+            flex: 1;
+        }
+        .wishlist-item-details h3 {
+            margin: 0 0 8px 0;
+        }
+        .wishlist-item-details p {
+            margin: 4px 0;
+            color: #333;
+        }
+        .wishlist-item-actions button {
+            background-color: #ff6b6b;
+            border: none;
+            color: white;
+            padding: 8px 12px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .empty-msg {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 20px;
+            color: #999;
+        }
+        a.back-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            color: #60a5fa;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a.back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <a href="product.html" class="back-link">&larr; Back to Products</a>
+        <h1>Your Wishlist</h1>
+        <div id="wishlist-container"></div>
+    </div>
+
+    <script>
+        const wishlistContainer = document.getElementById('wishlist-container');
+        const wishlistKey = 'wishlistItems';
+
+        // Load wishlist from localStorage
+        function getWishlist() {
+            const wishlistJSON = localStorage.getItem(wishlistKey);
+            return wishlistJSON ? JSON.parse(wishlistJSON) : [];
+        }
+
+        // Save wishlist to localStorage
+        function saveWishlist(items) {
+            localStorage.setItem(wishlistKey, JSON.stringify(items));
+        }
+
+        // Remove item from wishlist by name
+        function removeFromWishlist(productName) {
+            let wishlist = getWishlist();
+            wishlist = wishlist.filter(item => item.name !== productName);
+            saveWishlist(wishlist);
+            renderWishlist();
+        }
+
+        // Render the wishlist items
+        function renderWishlist() {
+            const wishlist = getWishlist();
+            wishlistContainer.innerHTML = '';
+
+            if (wishlist.length === 0) {
+                wishlistContainer.innerHTML = `<p class="empty-msg">Your wishlist is empty.</p>`;
+                return;
+            }
+
+            wishlist.forEach(item => {
+                const itemDiv = document.createElement('div');
+                itemDiv.className = 'wishlist-item';
+
+                itemDiv.innerHTML = `
+                    <img src="${item.img}" alt="${item.name}">
+                    <div class="wishlist-item-details">
+                        <h3>${item.name}</h3>
+                        <p>Price: PKR${item.price}</p>
+                    </div>
+                    <div class="wishlist-item-actions">
+                        <button class="remove-btn">Remove</button>
+                    </div>
+                `;
+
+                const removeBtn = itemDiv.querySelector('.remove-btn');
+                removeBtn.addEventListener('click', () => removeFromWishlist(item.name));
+
+                wishlistContainer.appendChild(itemDiv);
+            });
+        }
+
+        // Initialize
+        renderWishlist();
+    </script>
+</body>
+
+</html>
